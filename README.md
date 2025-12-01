@@ -1,4 +1,9 @@
-## Hi there 👋
+## Greatings 👋
+
+🌱 I’m currently learning about neovim plugins and ESP32 programming with neovim and the `arduino-cli` environment.
+
+⚡ Fun fact: I have been programming since the days of QBASIC
+
 
 <!--
 **wbelser/wbelser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
